@@ -17,7 +17,7 @@
   <img src="docs/media/trecho.gif" width="960" alt="O painel marca o início e o fim de um trecho e o botão Gravar acende">
 </p>
 
-A página publicada fica em [roanfersa-a11y.github.io/orfeu-partitura](https://roanfersa-a11y.github.io/orfeu-partitura/). O código da extensão fica no repositório do [Orfeu](https://github.com/roanfersa-a11y/orfeu), em [`apps/extensao`](https://github.com/roanfersa-a11y/orfeu/tree/main/apps/extensao). Esta pasta é o site: a página, os cinco demos e a marca.
+A página publicada fica em [roanfersa-a11y.github.io/orfeu-partitura](https://roanfersa-a11y.github.io/orfeu-partitura/). O código da extensão fica no repositório do [Orfeu](https://github.com/roanfersa-a11y/orfeu), em [`apps/extensao`](https://github.com/roanfersa-a11y/orfeu/tree/main/apps/extensao). Esta pasta é o site: a página, os desenhos e a marca.
 
 ## Sumário
 
@@ -130,7 +130,7 @@ O ID são as 32 letras no cartão da extensão. Depois de recarregar, **Get audi
 | Parte | Lugar |
 | --- | --- |
 | Esta página | [`index.html`](index.html), publicada pelo GitHub Pages em `main` |
-| Demos | [`videos/`](videos/) — cinco passagens no Chrome, com som |
+| Desenhos | [`docs/media/`](docs/media/) — o trecho e a partitura |
 | Extensão | [`apps/extensao`](https://github.com/roanfersa-a11y/orfeu/tree/main/apps/extensao) no repositório Orfeu |
 | Peça | [`apps/extensao/peca.js`](https://github.com/roanfersa-a11y/orfeu/blob/main/apps/extensao/peca.js) |
 | Transcrição | [`apps/extensao/sheetsage.js`](https://github.com/roanfersa-a11y/orfeu/blob/main/apps/extensao/sheetsage.js) |
@@ -140,11 +140,11 @@ O ID são as 32 letras no cartão da extensão. Depois de recarregar, **Get audi
 
 O SheetSage2 escreve a transcrição e segue com a licença de quem publicou os pesos. O código do Orfeu ainda não tem um arquivo de licença. A extensão não está na Chrome Web Store.
 
-Os vídeos desta página são demonstrações de músicas dos seus artistas. Os direitos da música e das imagens continuam com quem as fez. A página avisa que não tem ligação com o YouTube nem com o Google.
+A página avisa que não tem ligação com o YouTube nem com o Google. Os desenhos mostram o caminho do trecho até a peça.
 
 ## Como as imagens deste README foram feitas
 
-Os dois GIFs são desenhos quadro a quadro, com as cores da página (`#101010`, `#f5f4f2`, `#fb5729`) e as palavras desta explicação. Nenhum quadro é uma captura de tela, uma conta, um vídeo real ou um áudio de alguém. As passagens reais ficam nos vídeos da [página](https://roanfersa-a11y.github.io/orfeu-partitura/).
+Os dois GIFs são desenhos quadro a quadro, com as cores da página (`#101010`, `#f5f4f2`, `#fb5729`) e as palavras desta explicação. Nenhum quadro é uma captura de tela, uma conta, um vídeo real ou um áudio de alguém. A imagem de compartilhamento, `assets/og-image.png`, é um desenho no mesmo tom.
 
 Para refazer:
 

@@ -69,7 +69,7 @@ code, kbd { font-family: var(--mono); font-size: .88em; background: var(--surfac
 .hero .fine { margin-top: 14px; font-size: 13px; color: var(--muted); }
 
 .player { background: #000; border: 1px solid var(--line); border-radius: 16px; overflow: hidden; }
-.player video { width: 100%; aspect-ratio: 16 / 9; background: #000; }
+.player video, .player img { width: 100%; aspect-ratio: 16 / 9; background: #000; object-fit: cover; }
 .feature { margin-top: 44px; }
 .vcap { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 14px; padding: 14px 18px; background: var(--panel); border-top: 1px solid var(--line); }
 .vcap strong { font-weight: 400; color: var(--ink); }
@@ -127,7 +127,7 @@ footer a:hover { color: var(--ink); }
   <div class="wrap">
     <a class="brand" href="#"><img src="assets/orfeu-128.png" alt="" width="28" height="28">Orfeu Partitura</a>
     <nav>
-      <a href="#demos">Demos</a>
+      <a href="#partitura">Partitura</a>
       <a href="#how">Como funciona</a>
       <a href="#helper">Áudio na hora</a>
       <a class="keep" href="#install">Instalar</a>
@@ -151,44 +151,27 @@ footer a:hover { color: var(--ink); }
     <p class="fine">Grátis · versão 1.6.0 · Chrome 116 ou mais novo, no computador · ainda fora da Chrome Web Store, então a instalação é em modo de desenvolvedor</p>
 
     <figure class="feature player" style="margin-inline:0">
-      <video controls playsinline preload="metadata" poster="videos/crystalline-echo.jpg">
-        <source src="videos/crystalline-echo.mp4" type="video/mp4">
-      </video>
+      <img src="docs/media/trecho.gif" alt="O painel marca o início e o fim do trecho e o botão de gravar acende" width="960" height="540">
       <figcaption class="vcap">
-        <strong>TENBLANK · Crystalline Echo</strong><span class="muted">a música inteira, 0:00–1:48</span>
-        <span class="tags"><span class="tag hot">Ouvir: os dois</span><span class="tag">Áudio na hora</span></span>
+        <strong>Escolha o trecho</strong><span class="muted">as alças marcam o início e o fim, até 10 minutos</span>
+        <span class="tags"><span class="tag hot">Gravar</span></span>
       </figcaption>
     </figure>
   </div>
 
-  <section id="demos">
+  <section id="partitura">
     <div class="wrap">
       <div class="head">
-        <h2>Mais demos</h2>
-        <p class="muted">Cada vídeo é uma passagem real no Chrome: abrir o painel, marcar o trecho, transcrever e tocar a partitura junto com o vídeo. Ligue o som.</p>
+        <h2>A partitura</h2>
+        <p class="muted">Os compassos acendem no tempo. Com o endereço do Orfeu configurado, a extensão grava a peça e abre a oficina.</p>
       </div>
-      <div class="grid2">
-        <figure class="player" style="margin:0">
-          <video controls playsinline preload="none" poster="videos/one-last-kiss.jpg"><source src="videos/one-last-kiss.mp4" type="video/mp4"></video>
-          <figcaption class="vcap"><strong>One Last Kiss · piano by Cateen</strong><span class="muted">0:00–4:13</span>
-            <span class="tags"><span class="tag hot">Ouvir: piano</span></span></figcaption>
-        </figure>
-        <figure class="player" style="margin:0">
-          <video controls playsinline preload="none" poster="videos/complicated.jpg"><source src="videos/complicated.mp4" type="video/mp4"></video>
-          <figcaption class="vcap"><strong>Avril Lavigne · Complicated</strong><span class="muted">THE FIRST TAKE, 1:45–2:45</span>
-            <span class="tags"><span class="tag hot">Ouvir: os dois</span></span></figcaption>
-        </figure>
-        <figure class="player" style="margin:0">
-          <video controls playsinline preload="none" poster="videos/end-of-beginning.jpg"><source src="videos/end-of-beginning.mp4" type="video/mp4"></video>
-          <figcaption class="vcap"><strong>Djo · End of Beginning</strong><span class="muted">ao vivo, 0:03–3:25</span>
-            <span class="tags"><span class="tag hot">Ouvir: os dois</span></span></figcaption>
-        </figure>
-        <figure class="player" style="margin:0">
-          <video controls playsinline preload="none" poster="videos/pop-art-town-i.jpg"><source src="videos/pop-art-town-i.mp4" type="video/mp4"></video>
-          <figcaption class="vcap"><strong>POP ART TOWN · 「i」</strong><span class="muted">ao vivo, 0:00–4:31</span>
-            <span class="tags"><span class="tag hot">Ouvir: os dois</span></span></figcaption>
-        </figure>
-      </div>
+      <figure class="player" style="margin:0">
+        <img src="docs/media/partitura.gif" alt="Os compassos acendem e a extensão abre a peça no Orfeu" width="960" height="540">
+        <figcaption class="vcap">
+          <strong>Abre a peça</strong><span class="muted">partitura, tomada do trecho e mixagem</span>
+          <span class="tags"><span class="tag hot">Com o vídeo</span></span>
+        </figcaption>
+      </figure>
     </div>
   </section>
 
@@ -247,7 +230,7 @@ footer a:hover { color: var(--ink); }
 
         <div class="card" id="helper">
           <h3>Opcional: áudio na hora</h3>
-          <p class="muted">Sem o helper, o Orfeu grava o trecho em tempo real, em qualquer sistema. No Windows, um programa pequeno busca o trecho com yt-dlp em segundos. É o botão <b>Áudio na hora</b> dos demos.</p>
+          <p class="muted">Sem o helper, o Orfeu grava o trecho em tempo real, em qualquer sistema. No Windows, um programa pequeno busca o trecho com yt-dlp em segundos. No painel, o botão aparece ao lado de Record.</p>
           <div class="req"><span class="tag">Windows</span><span class="tag">Python</span><span class="tag">yt-dlp</span><span class="tag">ffmpeg</span></div>
           <ol class="list">
             <li><div><p><b>Instale</b> Python e ffmpeg, e depois o yt-dlp:</p>
@@ -277,14 +260,11 @@ footer a:hover { color: var(--ink); }
       <a href="https://github.com/roanfersa-a11y/orfeu/issues">Relatar um problema</a>
     </div>
     <p>Orfeu Partitura. A transcrição é do SheetSage2. Não tem ligação com o YouTube nem com o Google.</p>
-    <p>Os vídeos de demonstração mostram músicas dos seus artistas. Os direitos da música e das imagens continuam com quem as fez.</p>
+    <p>Os desenhos desta página mostram o caminho do trecho até a peça.</p>
   </div>
 </footer>
 
 <script>
-  document.querySelectorAll('video').forEach((v) => v.addEventListener('play', () => {
-    document.querySelectorAll('video').forEach((o) => { if (o !== v) o.pause(); });
-  }));
   document.querySelectorAll('[data-copy]').forEach((b) => b.addEventListener('click', async () => {
     const original = b.textContent;
     try { await navigator.clipboard.writeText(b.dataset.copy); b.textContent = 'Copiado'; }
